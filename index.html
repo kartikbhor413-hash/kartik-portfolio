@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a09">
+  <meta name="description" content="The portfolio of Kartik Bhor, AI/ML engineer in progress and full-stack developer.">
+  <title>Kartik Bhor | AI/ML &amp; Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500;600;650;700;750;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=mobile-center-2">
+  <link rel="stylesheet" href="about.css?v=hands-1">
+  <link rel="stylesheet" href="intro.css?v=seamless-1">
+  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="skills.css">
+  <link rel="stylesheet" href="journey.css">
+  <link rel="stylesheet" href="hero-motion.css">
+  <link rel="stylesheet" href="contact.css">
+  <script src="script.js?v=hands-1" defer></script>
+  <script src="intro-canvas.js" defer></script>
+  <script src="intro.js?v=seamless-1" defer></script>
+  <script src="projects.js" defer></script>
+  <script src="skills.js" defer></script>
+  <script src="hero-motion.js" defer></script>
+  <script src="contact.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="hero" id="home" aria-label="Introduction">
+      <div class="hero-motion-bg" aria-hidden="true">
+        <div class="hero-light"></div>
+        <canvas class="hero-dust"></canvas>
+        <svg class="hero-waves" viewBox="0 0 1200 220" preserveAspectRatio="none">
+          <path d="M-80 130 C150 10 270 220 490 172 S800 220 980 114 S1170 70 1280 5"/>
+          <path d="M-80 146 C150 26 270 234 490 184 S800 232 980 126 S1170 82 1280 17"/>
+          <path d="M-80 162 C150 42 270 248 490 196 S800 244 980 138 S1170 94 1280 29"/>
+        </svg>
+      </div>
+      <div class="ambient ambient-one" aria-hidden="true"></div>
+      <div class="ambient ambient-two" aria-hidden="true"></div>
+      <div class="orbit orbit-one" aria-hidden="true"></div>
+      <div class="orbit orbit-two" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+      <header class="topbar">
+        <a class="wordmark" href="#home" aria-label="Kartik Bhor, home">KB<span>.</span></a>
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+        <nav class="nav" aria-label="Main navigation">
+          <a class="nav-link active" href="#home">Home</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#experience">Experience</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </nav>
+        <a class="cv-button" href="#contact">Download CV <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 17v3h14v-3"/></svg></a>
+      </header>
+
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> HELLO, I’M</p>
+        <h1 tabindex="-1">KARTIK <span>BHOR</span></h1>
+        <div class="scribble" aria-hidden="true"><svg viewBox="0 0 364 20" preserveAspectRatio="none"><path d="M3 13C84 10 112 2 179 8s116 3 182-4"/><path d="M36 18c73-8 167-7 257-4"/></svg></div>
+        <p class="role">AI/ML Engineer in Progress <span class="divider">|</span> Full-Stack Developer</p>
+        <p class="tagline">Building intelligent solutions<br>for a <em>smarter</em> tomorrow.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#projects">Explore My Work <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+          <a class="button button-outline" href="#contact">Let’s Connect <svg class="send-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7Zm0 0L11 13"/></svg></a>
+        </div>
+      </div>
+
+      <div class="portrait" role="img" aria-label="Portrait of Kartik Bhor">
+        <div class="portrait-halo"><svg class="hero-rings" viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="140"/><circle cx="150" cy="150" r="130"/><circle class="ring-travel" cx="150" cy="150" r="140" stroke-dasharray="35 845"/></svg></div>
+        <img class="portrait-art" src="assets/kartik-bhor-cutout.png" alt="Kartik Bhor" fetchpriority="high">
+        <span class="portrait-caption">MADE WITH CURIOSITY <span>✳</span></span>
+      </div>
+
+      <a class="education" href="#about"><img class="cap" src="assets/kartik-bhor-education-logo.png" alt=""><span><strong>B.Tech CSE (AIML)</strong><small>Sandip University</small></span></a>
+      <div class="tech-stack" aria-label="Technology logos">
+        <span class="tech python" role="img" aria-label="Python"><svg viewBox="0 0 38 38" aria-hidden="true"><path fill="#3776AB" d="M18.8 3.3c-7.2 0-8.6 2.8-8.6 6.8v5.1h9.1V17H7.2c-4.2 0-6.4 2.7-6.4 7.4s2 7.4 6.1 7.4h3.5v-5.7c0-2.3 1.8-4.1 4.1-4.1h9c1.8 0 3.2-1.5 3.2-3.4V10c0-4.1-3.5-6.7-8-6.7Zm-4.7 4.1a1.7 1.7 0 1 1 0 3.4 1.7 1.7 0 0 1 0-3.4Z"/><path fill="#FFD43B" d="M19.3 34.7c7.2 0 8.6-2.8 8.6-6.8v-5.1h-9.1V21h12.1c4.2 0 6.4-2.7 6.4-7.4s-2-7.4-6.1-7.4h-3.5v5.7c0 2.3-1.8 4.1-4.1 4.1h-9c-1.8 0-3.2 1.5-3.2 3.4V28c0 4.1 3.5 6.7 8 6.7Zm4.7-4.1a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.4Z"/></svg></span>
+        <span class="tech cpp" role="img" aria-label="C plus plus"><svg viewBox="0 0 42 42" aria-hidden="true"><path fill="#1677C8" d="m21 2.8 17.1 9.9v17.6L21 40.2 3.9 30.3V12.7Z"/><path d="M23.8 13.3a10.1 10.1 0 1 0 0 15.4" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="4.2"/><path d="M27 18.4v8.2m-4.1-4.1h8.2" stroke="#fff" stroke-linecap="round" stroke-width="2.3"/></svg></span>
+        <span class="tech java" role="img" aria-label="Java"><svg viewBox="0 0 38 38" fill="none" aria-hidden="true"><path d="M18 5c4 4-6 5-2 9m7-12c5 5-8 7-4 12" stroke="#ed6546" stroke-width="1.8" stroke-linecap="round"/><path d="M10 18h18l-2.2 9H12.2L10 18Z" stroke="#ed6546" stroke-width="2" stroke-linejoin="round"/><path d="M12 23c3 2 11 2 14 0M8 30c5 3 17 3 22 0m-18 4h14" stroke="#ed6546" stroke-width="1.8" stroke-linecap="round"/><path d="M28 19c5 0 5 6 0 6" stroke="#ed6546" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+        <span class="tech react" role="img" aria-label="React"><svg viewBox="0 0 44 44" fill="none" aria-hidden="true"><circle cx="22" cy="22" r="3" fill="currentColor"/><ellipse cx="22" cy="22" rx="19" ry="7"/><ellipse cx="22" cy="22" rx="19" ry="7" transform="rotate(60 22 22)"/><ellipse cx="22" cy="22" rx="19" ry="7" transform="rotate(120 22 22)"/></svg></span>
+        <span class="tech code" role="img" aria-label="Web development"><svg viewBox="0 0 38 38" fill="none" aria-hidden="true"><path d="m13 10-9 9 9 9m12-18 9 9-9 9M22 7l-6 24" stroke="#f4f3ed" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
+      <div class="stats" aria-label="Portfolio highlights"><div class="stats-mark" aria-hidden="true">↗</div><div class="stat"><strong>50K<span>+</span></strong><small>Happy Users</small></div><span class="stat-rule"></span><div class="stat"><strong>10<span>+</span></strong><small>Projects</small></div><span class="stat-rule"></span><div class="stat"><strong>1<span>+</span></strong><small>Years Learning</small></div></div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll to about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="about-layout">
+        <div class="about-art" aria-hidden="true">
+          <img class="about-art-base" src="assets/about-gold-background.png" alt="" width="880" height="887" loading="lazy">
+          <span class="about-art-ring"></span>
+          <img class="about-robot" src="assets/about-robot.png" alt="" width="880" height="887" loading="lazy">
+          <img class="about-human" src="assets/about-human.png" alt="" width="880" height="887" loading="lazy">
+          <span class="about-contact-glow"></span>
+        </div>
+        <div class="about-copy">
+          <p class="about-kicker"><span></span> 01 / ABOUT ME</p>
+          <h2 id="about-title">About <span>Me.</span></h2>
+          <div class="about-stroke" aria-hidden="true"></div>
+          <p class="about-intro">Hi, I’m <strong>Kartik Bhor.</strong></p>
+          <p>I’m a B.Tech CSE student specializing in Artificial Intelligence and Machine Learning at Sandip University. I enjoy exploring how intelligent systems work and building web applications that bring ideas to life.</p>
+          <dl class="about-details">
+            <div><dt>Education</dt><dd>B.Tech CSE (AIML)</dd></div>
+            <div><dt>University</dt><dd>Sandip University</dd></div>
+            <div><dt>Focus</dt><dd>AI/ML &amp; Full-Stack Development</dd></div>
+          </dl>
+          <div class="about-tools" aria-label="Technologies"><span>Python</span><span>C++</span><span>Java</span><span>React</span></div>
+          <a class="button button-gold" href="#projects">Explore My Work <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="project-section" id="projects" aria-labelledby="projects-title">
+      <div class="project-stage">
+        <div class="robot-art" aria-hidden="true">
+          <img class="robot-background" src="assets/projects-orbit.webp" alt="" width="820" height="878" loading="lazy">
+          <span class="robot-orbit"></span>
+          <div class="robot-pose"><div class="robot-idle">
+            <img class="robot-head" src="assets/projects-robot.webp" alt="" width="820" height="878" loading="lazy">
+            <span class="robot-eye eye-left"></span><span class="robot-eye eye-right"></span>
+          </div></div>
+        </div>
+        <div class="project-intro">
+          <p class="project-kicker"><span></span> 03 / PROJECTS</p>
+          <h2 id="projects-title">My <span>Projects.</span></h2>
+          <div class="project-stroke" aria-hidden="true"></div>
+          <p class="project-summary">Explore my work across Artificial Intelligence &amp; Machine Learning and Full-Stack Web Development.</p>
+          <div class="project-categories">
+            <a class="category-card" href="#projects-ai" data-category="ai">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M23 9c-4-5-11-3-13 3-5 1-7 6-6 10-3 5 0 11 5 13 2 6 9 8 14 4V9Zm2 0c4-5 11-3 13 3 5 1 7 6 6 10 3 5 0 11-5 13-2 6-9 8-14 4V9Z"/><path d="M14 15v8l5 3m-9 4 7 1m16-16v8l-5 3m10 4-7 1"/></svg>
+              <h3>AI/ML Projects</h3><p>Machine Learning, Deep Learning and AI-based real-world solutions.</p>
+              <span class="category-action">Explore AI/ML <span aria-hidden="true">→</span></span>
+            </a>
+            <a class="category-card" href="#projects-fullstack" data-category="fullstack">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m16 12-12 12 12 12m16-24 12 12-12 12M28 7 20 41"/></svg>
+              <h3>Full-Stack Projects</h3><p>Modern web applications and connected services.</p>
+              <span class="category-action">Explore Full-Stack <span aria-hidden="true">→</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="project-results" id="projects-ai" hidden>
+        <a class="project-back" href="#projects">← All project categories</a>
+        <h3>AI/ML Projects</h3>
+        <article class="project-entry"><h4>Smart Attendance System</h4><p>Attendance management using face recognition, a dashboard, and digital records. The repository describes it as under development.</p><div class="about-tools"><span>Python</span><span>Flask</span><span>OpenCV</span></div><a href="https://github.com/kartikbhor413-hash/SMART-ATTENDANCE-SYSTEM-" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></article>
+      </div>
+      <div class="project-results" id="projects-fullstack" hidden>
+        <a class="project-back" href="#projects">← All project categories</a>
+        <h3>Full-Stack Projects</h3>
+        <article class="project-entry"><h4>Hospital Management System</h4><p>A healthcare management project covering patients, appointments, billing and role based workflows.</p><div class="about-tools"><span>Python</span><span>Flask</span><span>HTML / CSS</span></div><a href="https://github.com/kartikbhor413-hash/HOSPITAL-MANAGEMENT-SYSTEM" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></article>
+        <article class="project-entry"><h4>Mango Stay</h4><p>A villa website with property pages and booking links. Its repository includes deployment instructions.</p><div class="about-tools"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://github.com/kartikbhor413-hash/hemant-more-project" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></article>
+      </div>
+    </section>
+    <section class="toolkit" id="skills" aria-labelledby="toolkit-title">
+      <header class="toolkit-header">
+        <p class="toolkit-kicker"><span></span><i></i>03 / THE TOOLKIT<span></span></p>
+        <h2 id="toolkit-title">Tools to <span>make things.</span></h2>
+        <p>The technologies I work with and explore across AI/ML, Deep Learning and Full-Stack Development.</p>
+      </header>
+      <div class="toolkit-layout">
+        <div class="toolkit-visual" aria-hidden="true">
+          <div class="toolkit-orbit"></div>
+          <canvas class="toolkit-canvas"></canvas>
+          <div class="toolkit-scan"></div>
+        </div>
+        <div class="toolkit-groups">
+          <section class="toolkit-group" aria-labelledby="toolkit-core">
+            <div class="toolkit-group-heading">
+              <img src="assets/toolkit/code-xml.svg" alt="" class="toolkit-heading-icon">
+              <h3 id="toolkit-core">Core Programming &amp; Development</h3><span></span>
+              <p>The foundations to build, develop and deploy robust solutions.</p>
+            </div>
+            <div class="toolkit-grid">
+              <button class="toolkit-card brand-python" type="button" data-tool="python"><span class="toolkit-icon"><img src="assets/toolkit/python.svg" alt=""></span><span class="toolkit-card-copy"><strong>Python</strong><small>AI, ML &amp; Backend</small></span></button>
+              <button class="toolkit-card brand-cpp" type="button" data-tool="cpp"><span class="toolkit-icon"><img src="assets/toolkit/cplusplus.svg" alt=""></span><span class="toolkit-card-copy"><strong>C++</strong><small>Systems &amp; Performance</small></span></button>
+              <button class="toolkit-card brand-java" type="button" data-tool="java"><span class="toolkit-icon"><img src="assets/toolkit/java.svg" alt=""></span><span class="toolkit-card-copy"><strong>Java</strong><small>OOP &amp; Applications</small></span></button>
+              <button class="toolkit-card brand-react" type="button" data-tool="react"><span class="toolkit-icon"><img src="assets/toolkit/react.svg" alt=""></span><span class="toolkit-card-copy"><strong>React</strong><small>Modern Frontend</small></span></button>
+            </div>
+          </section>
+          <section class="toolkit-group" aria-labelledby="toolkit-data">
+            <div class="toolkit-group-heading">
+              <img src="assets/toolkit/brain-circuit.svg" alt="" class="toolkit-heading-icon">
+              <h3 id="toolkit-data">AI / ML &amp; Data Science</h3><span></span>
+              <p>From data to intelligent models and real-world predictions.</p>
+            </div>
+            <div class="toolkit-grid">
+              <button class="toolkit-card" type="button" data-tool="ml"><span class="toolkit-icon concept"><img src="assets/toolkit/chart-no-axes-combined.svg" alt=""></span><span class="toolkit-card-copy"><strong>Machine Learning</strong><small>Model Building &amp; Prediction</small></span></button>
+              <button class="toolkit-card" type="button" data-tool="deep"><span class="toolkit-icon concept"><img src="assets/toolkit/network.svg" alt=""></span><span class="toolkit-card-copy"><strong>Deep Learning</strong><small>CNN · RNN · Transformers</small></span></button>
+              <button class="toolkit-card" type="button" data-tool="data"><span class="toolkit-icon concept"><img src="assets/toolkit/database.svg" alt=""></span><span class="toolkit-card-copy"><strong>Data Science</strong><small>Data Analysis &amp; Insights</small></span></button>
+              <button class="toolkit-card" type="button" data-tool="mlops"><span class="toolkit-icon concept"><img src="assets/toolkit/infinity.svg" alt=""></span><span class="toolkit-card-copy"><strong>MLOps</strong><small>Training · Deployment · Monitoring</small></span></button>
+            </div>
+          </section>
+          <section class="toolkit-group" aria-labelledby="toolkit-ai">
+            <div class="toolkit-group-heading">
+              <img src="assets/toolkit/layers.svg" alt="" class="toolkit-heading-icon">
+              <h3 id="toolkit-ai">Modern AI Systems &amp; LLM Ecosystem</h3><span></span>
+              <p>Exploring intelligent, context-aware and connected AI applications.</p>
+            </div>
+            <div class="toolkit-grid">
+              <button class="toolkit-card" type="button" data-tool="llm"><span class="toolkit-icon concept"><img src="assets/toolkit/messages-square.svg" alt=""></span><span class="toolkit-card-copy"><strong>LLM</strong><small>Large Language Models<br>GPT · Llama · Gemini</small></span></button>
+              <button class="toolkit-card" type="button" data-tool="rag"><span class="toolkit-icon concept"><img src="assets/toolkit/file-search.svg" alt=""></span><span class="toolkit-card-copy"><strong>RAG</strong><small>Retrieval-Augmented Generation</small></span></button>
+              <button class="toolkit-card" type="button" data-tool="mcp"><span class="toolkit-icon concept"><img src="assets/toolkit/workflow.svg" alt=""></span><span class="toolkit-card-copy"><strong>MCP</strong><small>Model Context Protocol</small></span></button>
+              <button class="toolkit-card" type="button" data-tool="agents"><span class="toolkit-icon concept"><img src="assets/toolkit/bot.svg" alt=""></span><span class="toolkit-card-copy"><strong>AI Agents</strong><small>Planning · Tools · Automation</small></span></button>
+            </div>
+          </section>
+        </div>
+      </div>
+      <dialog class="toolkit-dialog" aria-labelledby="toolkit-detail-title">
+        <button class="toolkit-close" type="button" aria-label="Close technology details">×</button>
+        <p class="toolkit-detail-label">TOOLKIT / TECHNOLOGY</p>
+        <h3 id="toolkit-detail-title"></h3>
+        <p class="toolkit-detail-description"></p>
+        <div class="toolkit-flow" aria-label="Concept workflow"></div>
+      </dialog>
+    </section>
+    <section class="journey" id="experience" aria-labelledby="journey-title">
+      <header class="journey-header">
+        <p>04 / THE JOURNEY</p>
+        <h2 id="journey-title">Always <span>learning.</span></h2>
+        <div>Driven by curiosity. Building through knowledge.</div>
+      </header>
+      <div class="journey-layout">
+        <div class="journey-art"><img src="assets/journey-education.svg" alt="Golden wireframe graduation cap above books on an illuminated platform" width="520" height="540"></div>
+        <article class="academic-card">
+          <p class="academic-label"><img src="assets/toolkit/graduation-cap.svg" alt=""> Academic Journey</p>
+          <h3>B.Tech CSE</h3>
+          <p class="academic-focus">Artificial Intelligence &amp; Machine Learning</p>
+          <p class="academic-university"><img src="assets/toolkit/landmark.svg" alt=""> Sandip University</p>
+          <span class="academic-status">Currently Pursuing</span>
+        </article>
+        <div class="journey-timeline">
+          <h3><img src="assets/toolkit/book-open.svg" alt=""> My Learning Journey</h3>
+          <ol>
+            <li><img src="assets/toolkit/code-xml.svg" alt=""><b>01</b><div><h4>Programming Foundations</h4><p>Python, C++, Java &amp; problem-solving.</p></div></li>
+            <li><img src="assets/toolkit/brain-circuit.svg" alt=""><b>02</b><div><h4>Artificial Intelligence &amp; Machine Learning</h4><p>Algorithms, neural networks &amp; intelligent systems.</p></div></li>
+            <li><img src="assets/toolkit/layers.svg" alt=""><b>03</b><div><h4>Modern AI Exploration</h4><p>Deep Learning, LLM, RAG, MCP &amp; AI Agents.</p></div></li>
+            <li><img src="assets/toolkit/rocket.svg" alt=""><b>04</b><div><h4>Real-World Development</h4><p>Building practical applications and exploring new technologies.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <section class="connect-section" id="contact" aria-labelledby="connect-title">
+      <div class="connect-copy">
+        <p class="connect-kicker">● &nbsp; GET IN TOUCH</p>
+        <h2 id="connect-title">Let’s <span>Connect.</span></h2>
+        <p>Have a project idea, collaboration, opportunity or just want to say hello? I’d love to hear from you!</p>
+        <div class="connect-reasons">
+          <div><span aria-hidden="true">↗</span><section><h3>Project Collaboration</h3><p>AI/ML, Full-Stack or Research Projects</p></section></div>
+          <div><span aria-hidden="true">▣</span><section><h3>Job Opportunities</h3><p>Internship · Full-Time · Freelance</p></section></div>
+          <div><span aria-hidden="true">☏</span><section><h3>General Enquiries</h3><p>Portfolio · Skills · Learning · More</p></section></div>
+        </div>
+      </div>
+      <form class="connect-form">
+        <header><span aria-hidden="true">◇</span><div><h3>Send Me a Message</h3><p>I’ll get back to you as soon as possible.</p></div></header>
+        <div class="connect-fields">
+          <label>Full Name <input name="name" autocomplete="name" placeholder="Enter your full name" required maxlength="120"></label>
+          <label>Email Address <input name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="254"></label>
+          <label class="connect-wide">Subject <select name="subject" required><option value="">Select a subject</option><option>Project Collaboration</option><option>Job Opportunity</option><option>General Enquiry</option></select></label>
+          <label class="connect-wide">Message <textarea name="message" rows="4" placeholder="Type your message here..." required maxlength="5000"></textarea></label>
+        </div>
+        <div class="connect-submit">
+          <div class="verification-area">
+            <div id="turnstile-widget"></div>
+            <small class="verification-note">Turnstile verification is not configured.</small>
+          </div>
+          <button class="button button-gold" type="submit">Send Message <span aria-hidden="true">→</span></button>
+        </div>
+        <small class="email-note">Opens your email app to send.</small>
+        <p class="connect-status" role="status"></p>
+      </form>
+    </section>
+    <footer class="portfolio-footer">
+      <div class="footer-grid">
+        <div><a class="wordmark" href="#home">KB<span>.</span></a><h3>Kartik Bhor</h3><p>AI/ML Engineer in Progress | Full-Stack Developer</p><a href="https://github.com/kartikbhor413-hash" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+        <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Toolkit</a><a href="#contact">Contact</a></div>
+        <div><h3>Projects</h3><a href="#projects">All Projects</a><a href="#projects-ai">AI/ML Projects</a><a href="#projects-fullstack">Full-Stack Projects</a></div>
+        <div><h3>Contact Info</h3><a href="mailto:kartikbhor413@gmail.com">kartikbhor413@gmail.com</a><a href="tel:+918668401442">+91 8668401442</a><p>Maharashtra, India</p></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Kartik Bhor. All Rights Reserved.</span><button class="replay-intro" type="button">REPLAY INTRO</button><a href="#home">Back to top ↑</a></div>
+    </footer>
+  </main>
+</body>
+</html>
